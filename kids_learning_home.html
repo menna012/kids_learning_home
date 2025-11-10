@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدرستي الصغيرة</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(180deg, #a18cd1, #fbc2eb, #f6d365, #fda085);
+      font-family: 'Tajawal', sans-serif;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(90deg, #a18cd1, #fbc2eb);
+      color: #fff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    header img {
+      width: 120px;
+      height: auto;
+      animation: bounce 3s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1605733160314-4c2b0b82b8d5?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+      border-radius: 25px;
+      margin: 20px auto;
+      max-width: 1200px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+      animation: fadeInDown 2s;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      animation: fadeInUp 2s;
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+    .course-card {
+      background-color: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease, box-shadow 0.3s ease;
+      animation: zoomIn 1s ease;
+    }
+    .course-card:hover {
+      transform: scale(1.07);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .course-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .course-card .content {
+      padding: 20px;
+      text-align: center;
+    }
+    .course-card h4 {
+      color: #a18cd1;
+      font-weight: bold;
+    }
+    .course-card p {
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #a18cd1, #fbc2eb);
+      color: #fff;
+      margin-top: 40px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3446/3446428.png" alt="شعار مدرستي الصغيرة">
+    <h1>مدرستي الصغيرة</h1>
+    <p>تعلم، العب، واكتشف عالمك!</p>
+  </header>
+
+  <section class="hero">
+    <h1>مرحبًا بكم في مدرستي الصغيرة 🎒</h1>
+    <p>تعلم بطريقة ممتعة وسهلة مع أصدقائك!</p>
+  </section>
+
+  <section class="courses">
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="كورس البرمجة للأطفال">
+      <div class="content">
+        <h4>مقدمة في البرمجة</h4>
+        <p>تعلم أساسيات البرمجة بطريقة ممتعة ومبسطة للأطفال.</p>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="كورس الرياضيات">
+      <div class="content">
+        <h4>الرياضيات الممتعة</h4>
+        <p>حل الألغاز والمسائل الحسابية بطريقة ممتعة!</p>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1581091012184-5c1d7b0a16d3?auto=format&fit=crop&w=800&q=80" alt="كورس الفن والرسم">
+      <div class="content">
+        <h4>الفن والرسم</h4>
+        <p>تعلم كيفية رسم لوحات جميلة بالألوان الزاهية.</p>
+      </div>
+    </div>
+
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=800&q=80" alt="كورس العلوم للأطفال">
+      <div class="content">
+        <h4>عالم العلوم</h4>
+        <p>اكتشف التجارب العلمية الممتعة وتعلم أشياء جديدة!</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 مدرستي الصغيرة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
